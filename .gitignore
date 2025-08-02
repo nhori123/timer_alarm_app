@@ -1,3 +1,21 @@
+.vscode/
+.venv/
+.env
+assets/sounds/*
+
+# メモ
+初期設定メモ.txt
+要件.md
+開発ステップ.md
+
+
+
+
+######
+
+
+
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]

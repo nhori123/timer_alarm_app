@@ -1,0 +1,55 @@
+{
+    "timers": [
+        {
+            "name": "ポモドーロ",
+            "duration_minutes": 25
+        },
+        {
+            "name": "短い休憩",
+            "duration_minutes": 5
+        },
+        {
+            "name": "長い休憩",
+            "duration_minutes": 15
+        }
+    ],
+    "alarms": [
+        {
+            "name": "朝の支度",
+            "time_str": "06:00",
+            "weekdays": [
+                0,
+                1,
+                2,
+                3,
+                4
+            ],
+            "repeat": true,
+            "enabled": true
+        },
+        {
+            "name": "ゴミ出し",
+            "time_str": "08:30",
+            "weekdays": [
+                1
+            ],
+            "repeat": true,
+            "enabled": false
+        },
+        {
+            "name": "会議リマインダー",
+            "time_str": "15:00",
+            "weekdays": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+            ],
+            "repeat": false,
+            "enabled": false
+        }
+    ]
+}
